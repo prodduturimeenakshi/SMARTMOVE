@@ -1,0 +1,6 @@
+Model,MAE,RMSE,R2
+Global average,10.132,14.284,-0.002
+Average by hour,9.318,13.416,0.116
+Average by bus + hour,9.286,13.449,0.112
+Linear Regression,7.242,10.671,0.441
+Random Forest,7.749,11.339,0.368
