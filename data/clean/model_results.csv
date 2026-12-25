@@ -1,6 +1,0 @@
-Model,MAE,RMSE,R2,MAE_spread_between_rounds
-Global average,9.31,12.85,-0.0,1.23
-Average by hour,8.43,11.94,0.13,1.28
-Average by bus + hour,8.15,11.62,0.18,0.9
-Linear regression,7.1,10.32,0.35,0.7
-Random forest,8.02,11.81,0.15,0.85
