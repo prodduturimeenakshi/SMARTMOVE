@@ -4,4 +4,4 @@ joblib==1.4.2
 numpy==1.26.4
 ortools==9.10.4067
 pandas==2.2.3
-scikit-learn==1.5.2
+scikit-learn==1.6.1
